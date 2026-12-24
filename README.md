@@ -24,6 +24,8 @@ Cars list higher when they're in excellent condition, newer with fewer miles, an
   - *So if you deal in luxury, buy them young and move them quickly.*
 - **California emissions (CARB) states:** little effect on price (about 0.5%).
   - *So don't adjust prices for CARB compliance.*
+ 
+Before acting on any of these, weigh them against acquisition and reconditioning costs and time to sell.
 
 ![Key price drivers](images/key_coefficients.png)
 
